@@ -1,23 +1,24 @@
 # Bruno Henrique Nunes
 
-I'm Bruno Henrique Nunes, an AI and software engineer based in Brazil. My work combines multi-agent applications, chatbots and RAG with a research background in computer vision and reproducible machine learning.
+I'm an Applied AI and Machine Learning Engineer based in Brazil, with a completed MSc in Artificial Intelligence from UNICAMP. I build LLM applications, AI agent workflows and reproducible machine learning systems, with Data Science as a complementary focus.
 
-Start with my [pathology ML pipeline](https://github.com/bhnunes/Master_Coding) for research engineering, my [selected applied-AI case studies](case-studies/README.md), and my current [English CV](https://github.com/bhnunes/resume/blob/main/Bruno_Henrique_Nunes_Applied_AI_ML_Engineer_EN.pdf). My earlier enterprise automation work provides a foundation in integration, testing and international delivery.
+My work includes large language models (LLMs), retrieval-augmented generation (RAG), AI agents, multi-agent systems, Natural Language Processing (NLP), semantic search, LLM evaluation, Python APIs, statistical analysis, data quality, automated testing and observability. My professional project summaries describe general methods and omit internal system names, data identifiers and implementation details.
 
-I focus on **Applied AI and Machine Learning Engineering**, with Data Science as a complementary direction. I completed my master's in Artificial Intelligence at UNICAMP. At IBM, my work includes multi-agent harnesses, conversational applications, retrieval-augmented generation, data exploration, model training and application development.
+Start with my [pathology machine learning pipeline](https://github.com/bhnunes/Master_Coding), [selected AI and machine learning work](case-studies/README.md), and [Applied AI / Machine Learning Engineer CV](https://github.com/bhnunes/resume/blob/main/Bruno_Henrique_Nunes_Applied_AI_ML_Engineer_EN.pdf). I also publish a role-tailored [Data Scientist CV](https://github.com/bhnunes/resume/blob/main/Bruno_Henrique_Nunes_Data_Scientist_EN.pdf).
 
 ## Selected work
 
-| Project | My contribution and scope | Status and evidence |
+| Project | Contribution and scope | Status and evidence |
 | --- | --- | --- |
 | **[Pathology ML pipeline](https://github.com/bhnunes/Master_Coding)** | Developed a reproducible prostate histopathology segmentation workflow covering data preparation, patient-level partitioning, model training, ensemble optimization and evaluation. | Archived master's research as of 21 October 2026; no ongoing maintenance. [Code and documentation](https://github.com/bhnunes/Master_Coding) · [Reproducibility artifacts](https://doi.org/10.25824/redu/EDPCF2). |
-| **[SDLC Run Insights Chatbot](case-studies/sdlc-run-insights-chatbot.md)** | Architected and developed a Python/FastAPI chatbot that retrieves software lifecycle run evidence and platform knowledge, using IBM watsonx LLMs to generate grounded responses. | Production-deployed professional project. Public case study; source code is not public. |
+| **[Retrieval-Grounded Conversational AI Application](case-studies/retrieval-grounded-conversational-ai.md)** | Developed a Python/FastAPI conversational AI application using retrieval-augmented generation, evidence retrieval, LLMs, input/output safeguards, automated testing and observability. | Professional project; source code and internal implementation details are not public. |
+| **[Selected 2026 professional projects](case-studies/README.md#selected-2026-professional-project-work)** | Method-level work in LLM and AI-agent evaluation, agentic software engineering, applied Data Science, multilingual NLP, semantic search, data quality, statistical analytics and telemetry enrichment. | Public summaries omit employer-specific systems, data identifiers and source code. |
 
-My research emphasizes experimental design, traceable artifacts and reproducibility. The DIAGSET artifact deposit contains generated research metadata and experimental outputs; it does not redistribute the original dataset images. My applied-AI work also includes automated testing, observability and safeguards around model inputs and outputs.
+My research emphasizes experimental design, data provenance and reproducibility. The REDU deposit contains generated research metadata and experimental artifacts; it does not redistribute the original DIAGSET images. My applied-AI work also includes safeguards around model inputs and outputs.
 
 ## Supporting work
 
-[AWS E-commerce Architecture](https://github.com/bhnunes/AlcanceGlobalEDN) is an academic team project in which I contributed as architect. It documents architecture and cost planning, with availability, security and scaling presented as design goals. Archived as of 21 October 2026; no ongoing maintenance.
+[AWS E-commerce Architecture](https://github.com/bhnunes/AlcanceGlobalEDN) preserves an academic team's cloud architecture and cost planning. My contribution was architecture; availability, security and scaling are design goals. Archived academic project as of 21 October 2026; no ongoing maintenance.
 
 [Help My CV](https://github.com/bhnunes/PI_Univesp_2024_2) is an earlier Portuguese-language academic resume-feedback application. Archived as of 21 October 2026; no ongoing maintenance.
 
