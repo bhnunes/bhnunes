@@ -6,7 +6,7 @@ My work includes large language models (LLMs), retrieval-augmented generation (R
 
 Start with my [pathology machine learning pipeline](https://github.com/bhnunes/Master_Coding), [selected AI and machine learning work](case-studies/README.md), and my current CVs.
 
-[English CV](https://github.com/bhnunes/resume/blob/main/v3/bruno_henrique_nunes_v3.pdf) · [Currículo em português](https://github.com/bhnunes/resume/blob/main/v3/bruno_henrique_nunes_PT_v3.pdf)
+[English CV](https://github.com/bhnunes/resume/blob/main/Bruno_Henrique_Nunes_CV_EN.pdf) · [Currículo em português](https://github.com/bhnunes/resume/blob/main/Bruno_Henrique_Nunes_CV_PT.pdf)
 
 ## Selected work
 
@@ -28,5 +28,3 @@ My research emphasizes experimental design, data provenance and reproducibility.
 ## Opportunities
 
 I'm interested in Applied AI, Machine Learning Engineering, computer vision and applied Data Science roles, particularly international remote opportunities that can hire someone based in Brazil.
-
-[English CV](https://github.com/bhnunes/resume/blob/main/v3/bruno_henrique_nunes_v3.pdf) · [Currículo em português](https://github.com/bhnunes/resume/blob/main/v3/bruno_henrique_nunes_PT_v3.pdf)
